@@ -11,3 +11,5 @@ In order to support in-build unit testing with shell-scripts and CLI commands fo
 I've started SSAT project as a personal project, not a Samsung project, at home because I wanted to use this for projects of both the employer (Samsung right now) and me (and other non-Samsung entities).
 
 
+The first application with SSAT will be a few software packages in NNSUITE. (http://github.com/nnsuite)
+
