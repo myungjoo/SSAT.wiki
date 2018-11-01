@@ -13,3 +13,5 @@ I've started SSAT project as a personal project, not a Samsung project, at home 
 
 The first application with SSAT will be a few software packages in NNSUITE. (http://github.com/nnsuite)
 
+
+[Doxygen Reference Manual (pdf) Generated on 2018/11/01](https://raw.githubusercontent.com/wiki/myungjoo/SSAT/doxygen/refman.pdf)
